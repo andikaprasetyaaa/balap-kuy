@@ -1,0 +1,11 @@
+@font-face { font-family: Sedgwick; src: url(../fonts/sedgwick.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 500; src: url(../fonts/barlow-500.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 600; src: url(../fonts/barlow-600.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 700; src: url(../fonts/barlow-700.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Barlow; font-weight: 700; font-style: italic; src: url(../fonts/barlow-700i.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Wet Paint'; src: url(../fonts/wetpaint.woff2) format('woff2'); }
+@font-face { font-family: 'Tilt Neon'; src: url(../fonts/tiltneon.woff2) format('woff2'); }
+@font-face { font-family: Monoton; src: url(../fonts/monoton.woff2) format('woff2'); }
+@font-face { font-family: Pacifico; src: url(../fonts/pacifico.woff2) format('woff2'); }
+@font-face { font-family: Bungee; src: url(../fonts/bungee.woff2) format('woff2'); }
+@font-face { font-family: Knewave; src: url(../fonts/knewave.woff2) format('woff2'); }

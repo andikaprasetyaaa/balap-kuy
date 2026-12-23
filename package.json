@@ -1,0 +1,12 @@
+{
+  "name": "aspal-liar",
+  "version": "1.0.0",
+  "description": "ASPAL LIAR - balap 3D berandalan cyberpunk. Solo atau sampai 10 orang dalam satu jaringan.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
